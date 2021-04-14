@@ -1,3 +1,3 @@
 Welcome to the test wiki!
 
-This is a cool page where you can write documentation, project requirements, cool ideas etc.
+This is a cool feature where you can create multiple pages to write documentation, project requirements, cool ideas etc.
